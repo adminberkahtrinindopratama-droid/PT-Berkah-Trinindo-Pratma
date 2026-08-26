@@ -1,2 +1,2 @@
-# PT-Berkah-Trinindo-Pratma
+# PT-Berkah-Trinindo-Pratama
 website-ptberkahtrinindopratama
